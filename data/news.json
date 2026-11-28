@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:15:22Z",
+  "generated_at": "2026-11-28T23:28:25Z",
   "items": [
     {
       "id": "a2bf7799633d",
@@ -141,22 +141,6 @@
       "published": "2026-11-18",
       "tags": [
         "ghk-cu",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "1e2075e00069",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Gut Microbiota and Microbial Metabolites in Central Precocious Puberty: A Narrative Review.",
-      "summary": "Published in Microorganisms. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Microorganisms)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092545/",
-      "published": "2026-11-18",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -1245,6 +1229,22 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "8a72649550b4",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The emergence and convergence of kisspeptin, leptin, pituitary adenylyl cyclase-activating polypeptide and glucagon-like peptide-1 in regulating the inexorable link between reproduction and energy balance.",
+      "summary": "Published in Front Endocrinol (Lausanne). See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Endocrinol (Lausanne))",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105647/",
+      "published": "2026-01-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
