@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-02T01:38:18Z",
+  "generated_at": "2026-12-03T06:35:55Z",
   "items": [
+    {
+      "id": "3a2383417c50",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The effect of electroacupuncture on glucose metabolism and the hypothalamic PI3K-AKT signaling pathway in a DHEA-induced rat model of PCOS.",
+      "summary": "Published in Acupunct Med. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Acupunct Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122475/",
+      "published": "2026-12-02",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "5abcf2775abd",
+      "category": "research",
+      "compound": "tesamorelin",
+      "title": "Weight management in people with HIV.",
+      "summary": "Published in Lancet HIV. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Lancet HIV)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43000036/",
+      "published": "2026-12-01",
+      "tags": [
+        "tesamorelin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "02821dd922ab",
+      "category": "research",
+      "compound": "CJC-1295",
+      "title": "Detection of CJC-1295 in Equine Plasma by ELISA.",
+      "summary": "Published in Drug Test Anal. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Drug Test Anal)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42876013/",
+      "published": "2026-12-01",
+      "tags": [
+        "cjc-1295",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "369e0559ede1",
       "category": "research",
@@ -82,14 +130,30 @@
       ]
     },
     {
-      "id": "f888f8f58473",
+      "id": "0f39bf960b91",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Identification of a tetrahydrocarbazole compound with potent anti-methicillin-resistant Staphylococcus aureus activity.",
+      "summary": "Published in Bioorg Chem. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Bioorg Chem)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118884/",
+      "published": "2026-11-30",
+      "tags": [
+        "ll-37",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "eb09183e1286",
       "category": "research",
       "compound": "kisspeptin",
-      "title": "Protective effects of p-coumaric acid against lead acetate-induced testicular tissue injury in rats: associations with oxidative stress, inflammation, apoptosis, and altered testicular kisspeptin-1/GnRH protein abundance.",
-      "summary": "Published in Mol Biol Rep. See abstract for full findings.",
+      "title": "Lack of relationship of plasma kisspeptin levels with neurobehavioral and social responsiveness disturbances in adults with Prader-Willi syndrome.",
+      "summary": "Published in J Psychiatr Res. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Mol Biol Rep)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102700/",
+      "source": "PubMed (J Psychiatr Res)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118761/",
       "published": "2026-11-27",
       "tags": [
         "kisspeptin",
@@ -274,22 +338,6 @@
       ]
     },
     {
-      "id": "5abcf2775abd",
-      "category": "research",
-      "compound": "tesamorelin",
-      "title": "Weight management in people with HIV.",
-      "summary": "Published in Lancet HIV. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Lancet HIV)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43000036/",
-      "published": "2026-11-08",
-      "tags": [
-        "tesamorelin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "06fcd14be164",
       "category": "research",
       "compound": "Melanotan",
@@ -322,22 +370,6 @@
       ]
     },
     {
-      "id": "d5177845ecd2",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Characterization of Immunomodulators and Cellular Signaling Molecules in Cleft Lip and Palate Tissues According to Cleft Laterality.",
-      "summary": "Published in J Pers Med. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Pers Med)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43082812/",
-      "published": "2026-10-30",
-      "tags": [
-        "ll-37",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "3de0fbade605",
       "category": "research",
       "compound": "LL-37",
@@ -354,22 +386,6 @@
       ]
     },
     {
-      "id": "13aa31ac44cd",
-      "category": "research",
-      "compound": "TB-500",
-      "title": "Investigational Peptides in Orthopaedic Practice: Evidence, Safety, and Patient Counseling for BPC-157, Thymosin Beta-4, and TB-500.",
-      "summary": "Published in J Am Acad Orthop Surg. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Am Acad Orthop Surg)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42937313/",
-      "published": "2026-10-27",
-      "tags": [
-        "tb-500",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "75b0bb508327",
       "category": "research",
       "compound": "Melanotan",
@@ -381,22 +397,6 @@
       "published": "2026-10-25",
       "tags": [
         "melanotan",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "02821dd922ab",
-      "category": "research",
-      "compound": "CJC-1295",
-      "title": "Detection of CJC-1295 in Equine Plasma by ELISA.",
-      "summary": "Published in Drug Test Anal. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Drug Test Anal)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42876013/",
-      "published": "2026-10-14",
-      "tags": [
-        "cjc-1295",
         "research",
         "pubmed"
       ]
@@ -445,22 +445,6 @@
       "published": "2026-10-02",
       "tags": [
         "ghk-cu",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "42d1084a55ac",
-      "category": "research",
-      "compound": "BPC-157",
-      "title": "Injectable Peptides in Aesthetic Medicine: When Optimization Replaces Outcomes.",
-      "summary": "Published in J Clin Aesthet Dermatol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Clin Aesthet Dermatol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43042351/",
-      "published": "2026-10-01",
-      "tags": [
-        "bpc-157",
         "research",
         "pubmed"
       ]
@@ -639,6 +623,22 @@
         "retatrutide",
         "clinicaltrials.gov",
         "recruiting"
+      ]
+    },
+    {
+      "id": "96e7946ee303",
+      "category": "clinical-trial",
+      "compound": "LL-37",
+      "title": "Interleukin-4Ra Blockade by Dupilumab Decreases Staphylococcus Colonization and Increases Microbial Diversity in CRSwNP",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-02.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05094570",
+      "published": "2026-01-12",
+      "tags": [
+        "ll-37",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -978,22 +978,6 @@
       ]
     },
     {
-      "id": "4b49f2d4e621",
-      "category": "clinical-trial",
-      "compound": "LL-37",
-      "title": "Crosstalk Between Mucosal-Associated Invariant T (MAIT) Cells and the Gut Microbiota and Mucosa in the Development of Type 1 Diabetes in Children",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-10-27.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT05054361",
-      "published": "2026-01-10",
-      "tags": [
-        "ll-37",
-        "clinicaltrials.gov",
-        "recruiting"
-      ]
-    },
-    {
       "id": "b9c0e7fc8109",
       "category": "clinical-trial",
       "compound": "Thymosin Alpha-1",
@@ -1170,6 +1154,22 @@
       ]
     },
     {
+      "id": "e5d7349bdec9",
+      "category": "research",
+      "compound": "BPC-157",
+      "title": "Rising documented use of unapproved BPC-157 and associated patient-reported outcomes curated from clinical notes.",
+      "summary": "Published in Biol Methods Protoc. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Biol Methods Protoc)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122278/",
+      "published": "2026-01-01",
+      "tags": [
+        "bpc-157",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "870b19fa66c3",
       "category": "research",
       "compound": "TB-500",
@@ -1245,22 +1245,6 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "8a72649550b4",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "The emergence and convergence of kisspeptin, leptin, pituitary adenylyl cyclase-activating polypeptide and glucagon-like peptide-1 in regulating the inexorable link between reproduction and energy balance.",
-      "summary": "Published in Front Endocrinol (Lausanne). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Front Endocrinol (Lausanne))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43105647/",
-      "published": "2026-01-01",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
