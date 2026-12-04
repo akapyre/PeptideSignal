@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-03T06:35:55Z",
+  "generated_at": "2026-12-04T09:32:56Z",
   "items": [
+    {
+      "id": "fcbc5b77588a",
+      "category": "research",
+      "compound": "BPC-157",
+      "title": "BPC-157 and other peptides: old and new hypes, challenges\u2026.",
+      "summary": "Published in Inflammopharmacology. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Inflammopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130680/",
+      "published": "2026-12-03",
+      "tags": [
+        "bpc-157",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "94fb969e6da3",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Retatrutide toxicity from online purchases prior to approval for human use: a case series.",
+      "summary": "Published in Clin Toxicol (Phila). See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Clin Toxicol (Phila))",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130599/",
+      "published": "2026-12-03",
+      "tags": [
+        "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "3a2383417c50",
       "category": "research",
@@ -162,22 +194,6 @@
       ]
     },
     {
-      "id": "3848878b7cc8",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Efficacy and Safety of Retatrutide in Adults With Type 2 Diabetes, Overweight or Obesity: A Meta-Analysis of Randomized Controlled Trials.",
-      "summary": "Published in Diabetes Obes Metab. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Diabetes Obes Metab)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098770/",
-      "published": "2026-11-26",
-      "tags": [
-        "retatrutide",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "d15fc0be4e7e",
       "category": "research",
       "compound": "LL-37",
@@ -221,22 +237,6 @@
       "published": "2026-11-19",
       "tags": [
         "bpc-157",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "e26223e9d190",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Modified Long-Acting UCN2 Promotes Fat Mass Loss While Preserving Skeletal Muscle Mass and Function in Mouse Models of Pharmacological Weight Loss and Sarcopenic Obesity.",
-      "summary": "Published in bioRxiv. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (bioRxiv)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100340/",
-      "published": "2026-11-19",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -356,7 +356,7 @@
     {
       "id": "410150a153b3",
       "category": "research",
-      "compound": "BPC-157",
+      "compound": "TB-500",
       "title": "Popularity Without Proof: A Narrative Review of Peptide Adjuncts to Testosterone Therapy in Body Composition and Functional-Driven Use.",
       "summary": "Published in Am J Mens Health. See abstract for full findings.",
       "why_it_matters": "",
@@ -364,7 +364,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43056390/",
       "published": "2026-11-01",
       "tags": [
-        "bpc-157",
+        "tb-500",
         "research",
         "pubmed"
       ]
@@ -626,6 +626,22 @@
       ]
     },
     {
+      "id": "b90b7bc21397",
+      "category": "clinical-trial",
+      "compound": "GHK-Cu",
+      "title": "Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
+      "summary": "Status: ENROLLING_BY_INVITATION. Registry entry updated 2026-12-03.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07888595",
+      "published": "2026-01-12",
+      "tags": [
+        "ghk-cu",
+        "clinicaltrials.gov",
+        "enrolling_by_invitation"
+      ]
+    },
+    {
       "id": "96e7946ee303",
       "category": "clinical-trial",
       "compound": "LL-37",
@@ -751,22 +767,6 @@
         "tesamorelin",
         "FDA",
         "enforcement"
-      ]
-    },
-    {
-      "id": "b90b7bc21397",
-      "category": "clinical-trial",
-      "compound": "GHK-Cu",
-      "title": "Systemic and Topical Geroprotective Rejuvenation Assessed by START/REST Aging Clocks",
-      "summary": "Status: ENROLLING_BY_INVITATION. Registry entry updated 2026-11-27.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07888595",
-      "published": "2026-01-11",
-      "tags": [
-        "ghk-cu",
-        "clinicaltrials.gov",
-        "enrolling_by_invitation"
       ]
     },
     {
@@ -1090,19 +1090,19 @@
       ]
     },
     {
-      "id": "e5a4855a4f0b",
+      "id": "b9a6eef753c7",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Body Composition and Adipose Tissue in HIV",
-      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
+      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT03226821",
+      "url": "https://clinicaltrials.gov/study/NCT06554717",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "terminated"
+        "recruiting"
       ]
     },
     {
@@ -1181,6 +1181,22 @@
       "published": "2026-01-01",
       "tags": [
         "tb-500",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "38fddbd90a54",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Health at risk in the digital age: misinformation, self-medication, and the search for unauthorized slimming pens in Brazil.",
+      "summary": "Published in Cien Saude Colet. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Cien Saude Colet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130271/",
+      "published": "2026-01-01",
+      "tags": [
+        "retatrutide",
         "research",
         "pubmed"
       ]
