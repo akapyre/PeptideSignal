@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:32:56Z",
+  "generated_at": "2026-12-05T00:45:30Z",
   "items": [
     {
       "id": "fcbc5b77588a",
@@ -98,6 +98,38 @@
       ]
     },
     {
+      "id": "e9ed625f62ec",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "summary": "Published in Alzheimers Dement. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Alzheimers Dement)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137287/",
+      "published": "2026-12-01",
+      "tags": [
+        "mots-c",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "235634a937d5",
+      "category": "research",
+      "compound": "SS-31",
+      "title": "Soft Movable Nanosystems for Synergistic Intervention of Hepatic Injury Induced by Severe Burns Plus Delayed Resuscitation.",
+      "summary": "Published in Adv Healthc Mater. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Adv Healthc Mater)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43036005/",
+      "published": "2026-12-01",
+      "tags": [
+        "ss-31",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "77334a7951db",
       "category": "research",
       "compound": "kisspeptin",
@@ -125,22 +157,6 @@
       "published": "2026-12-01",
       "tags": [
         "melanotan",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "76c7aded9c2f",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Comparative Gastrointestinal Safety of CagriSema, Survodutide, Mazdutide, Retatrutide and Cotadutide in Adults With Overweight or Obesity: A Systematic Review and Network Meta-Analysis.",
-      "summary": "Published in Diabetes Obes Metab. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Diabetes Obes Metab)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43114904/",
-      "published": "2026-11-30",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -210,17 +226,17 @@
       ]
     },
     {
-      "id": "10895b669e9f",
+      "id": "9ca5e041b6a6",
       "category": "research",
-      "compound": "MOTS-c",
-      "title": "MOTS-c: A Narrative Review of Cell and Molecular, Preclinical, Clinical, and Regulatory Literature in Regenerative, Longevity, and Pain Medicine.",
-      "summary": "Published in Biomedicines. See abstract for full findings.",
+      "compound": "SS-31",
+      "title": "Lipin-1-cardiolipin axis sustains mitochondrial respiration and efferocytosis in macrophages.",
+      "summary": "Published in bioRxiv. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Biomedicines)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087953/",
-      "published": "2026-11-20",
+      "source": "PubMed (bioRxiv)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134486/",
+      "published": "2026-11-24",
       "tags": [
-        "mots-c",
+        "ss-31",
         "research",
         "pubmed"
       ]
@@ -269,22 +285,6 @@
       "published": "2026-11-16",
       "tags": [
         "slu-pp-332",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "235634a937d5",
-      "category": "research",
-      "compound": "SS-31",
-      "title": "Soft Movable Nanosystems for Synergistic Intervention of Hepatic Injury Induced by Severe Burns Plus Delayed Resuscitation.",
-      "summary": "Published in Adv Healthc Mater. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Adv Healthc Mater)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43036005/",
-      "published": "2026-11-15",
-      "tags": [
-        "ss-31",
         "research",
         "pubmed"
       ]
@@ -370,6 +370,22 @@
       ]
     },
     {
+      "id": "e736f1c39606",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Suspected Drug-Induced Hepatocellular Injury Following Use of an Unregulated Injectable Product Marketed as Retatrutide: A Case Report.",
+      "summary": "Published in Cureus. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Cureus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134942/",
+      "published": "2026-11-01",
+      "tags": [
+        "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "3de0fbade605",
       "category": "research",
       "compound": "LL-37",
@@ -397,22 +413,6 @@
       "published": "2026-10-25",
       "tags": [
         "melanotan",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "11bdbae2553e",
-      "category": "research",
-      "compound": "SS-31",
-      "title": "Mitochondrial Quality Control in Degenerative Musculoskeletal Diseases: Signaling Networks and Therapeutic Landscapes.",
-      "summary": "Published in Adv Sci (Weinh). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Adv Sci (Weinh))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42875857/",
-      "published": "2026-10-14",
-      "tags": [
-        "ss-31",
         "research",
         "pubmed"
       ]
@@ -1090,19 +1090,19 @@
       ]
     },
     {
-      "id": "b9a6eef753c7",
+      "id": "e5a4855a4f0b",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
+      "title": "Body Composition and Adipose Tissue in HIV",
+      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06554717",
+      "url": "https://clinicaltrials.gov/study/NCT03226821",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "recruiting"
+        "terminated"
       ]
     },
     {
