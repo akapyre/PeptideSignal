@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-05T23:55:13Z",
+  "generated_at": "2026-12-06T15:25:06Z",
   "items": [
+    {
+      "id": "66d39715494f",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
+      "summary": "Published in Eur J Clin Pharmacol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Eur J Clin Pharmacol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142442/",
+      "published": "2026-12-05",
+      "tags": [
+        "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "157411fc1fa6",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Ischemic Postconditioning Attenuates Myocardial Ischemia/Reperfusion Injury and Alters Ferroptosis- and Mitochondrial Quality Control-Associated Markers in Rats.",
+      "summary": "Published in Int J Biochem Cell Biol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Int J Biochem Cell Biol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143219/",
+      "published": "2026-12-05",
+      "tags": [
+        "mots-c",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "fcbc5b77588a",
       "category": "research",
@@ -66,6 +98,22 @@
       ]
     },
     {
+      "id": "f2385e240391",
+      "category": "research",
+      "compound": "GHK-Cu",
+      "title": "Tetrahedral DNA nanostructure-based delivery of GHK-Cu alleviates inflammation and promotes periodontal tissue repair.",
+      "summary": "Published in Mater Today Bio. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Mater Today Bio)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141753/",
+      "published": "2026-12-01",
+      "tags": [
+        "ghk-cu",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "02821dd922ab",
       "category": "research",
       "compound": "CJC-1295",
@@ -125,22 +173,6 @@
       "published": "2026-12-01",
       "tags": [
         "ss-31",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "77334a7951db",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Sexual experience and female-soiled bedding independently increase c-Fos expression in hypothalamic Kiss1-hrGFP neurons of male mice.",
-      "summary": "Published in J Neuroendocrinol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Neuroendocrinol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116822/",
-      "published": "2026-12-01",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -258,6 +290,22 @@
       ]
     },
     {
+      "id": "d4145caf233e",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Kisspeptin and melanocortin agonists in male sexual function: human evidence, endpoint interpretation, and translational gaps.",
+      "summary": "Published in Neuropeptides. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Neuropeptides)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142949/",
+      "published": "2026-11-19",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "1d91e636abb0",
       "category": "research",
       "compound": "GHK-Cu",
@@ -285,22 +333,6 @@
       "published": "2026-11-16",
       "tags": [
         "slu-pp-332",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "7531e95fe152",
-      "category": "research",
-      "compound": "MOTS-c",
-      "title": "Nrf2 Inhibits CXCL2-Dependent Neutrophil Recruitment to Alleviate Airway Inflammation and Epithelial Barrier Injury in House Dust Mite-Induced Murine Asthma.",
-      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Int J Mol Sci)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43091814/",
-      "published": "2026-11-13",
-      "tags": [
-        "mots-c",
         "research",
         "pubmed"
       ]
@@ -402,22 +434,6 @@
       ]
     },
     {
-      "id": "75b0bb508327",
-      "category": "research",
-      "compound": "Melanotan",
-      "title": "Tachycardia and rhabdomyolysis after use of melanotan and an uncommon synthetic cannabinoid receptor agonist.",
-      "summary": "Published in Am J Emerg Med. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Am J Emerg Med)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981758/",
-      "published": "2026-10-25",
-      "tags": [
-        "melanotan",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "4218c9b5e87e",
       "category": "research",
       "compound": "KPV",
@@ -429,22 +445,6 @@
       "published": "2026-10-07",
       "tags": [
         "kpv",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "d4bab8692bad",
-      "category": "research",
-      "compound": "GHK-Cu",
-      "title": "Peptides in Aesthetic Dermatology: Classification, Fibroblast-Centered Mechanisms, Delivery Technologies, and Clinical Evidence.",
-      "summary": "Published in Life (Basel). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Life (Basel))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42942246/",
-      "published": "2026-10-02",
-      "tags": [
-        "ghk-cu",
         "research",
         "pubmed"
       ]
@@ -1181,22 +1181,6 @@
       "published": "2026-01-01",
       "tags": [
         "tb-500",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "38fddbd90a54",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Health at risk in the digital age: misinformation, self-medication, and the search for unauthorized slimming pens in Brazil.",
-      "summary": "Published in Cien Saude Colet. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Cien Saude Colet)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130271/",
-      "published": "2026-01-01",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
