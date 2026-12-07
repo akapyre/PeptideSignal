@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-07T00:00:17Z",
+  "generated_at": "2026-12-07T18:47:16Z",
   "items": [
+    {
+      "id": "a41b8a518a39",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Impact of cathelicidin cleavage by SpeB on Streptococcus pyogenes CovRS signaling.",
+      "summary": "Published in J Bacteriol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (J Bacteriol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147126/",
+      "published": "2026-12-07",
+      "tags": [
+        "ll-37",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "bdf3079c0881",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Navigating the Connection Between Obesity and Early Puberty: Insights From the Hypothalamic PI3K/AKT/mTOR Pathway.",
+      "summary": "Published in Obes Rev. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Obes Rev)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144976/",
+      "published": "2026-12-06",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "66d39715494f",
       "category": "research",
@@ -226,22 +258,6 @@
       ]
     },
     {
-      "id": "eb09183e1286",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Lack of relationship of plasma kisspeptin levels with neurobehavioral and social responsiveness disturbances in adults with Prader-Willi syndrome.",
-      "summary": "Published in J Psychiatr Res. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Psychiatr Res)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118761/",
-      "published": "2026-11-27",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "d15fc0be4e7e",
       "category": "research",
       "compound": "LL-37",
@@ -413,22 +429,6 @@
       "published": "2026-11-01",
       "tags": [
         "retatrutide",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "3de0fbade605",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Acute Intravenous Tolerability of Antimicrobial Peptides Derived from the Human Cathelicidin LL-37 and Local Antibacterial Activity of Its FK-16 Fragment in a Methicillin-Resistant Staphylococcus epidermidis Rat Femoral Osteotomy Model.",
-      "summary": "Published in Antibiotics (Basel). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Antibiotics (Basel))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43090116/",
-      "published": "2026-10-28",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
@@ -1090,19 +1090,19 @@
       ]
     },
     {
-      "id": "e5a4855a4f0b",
+      "id": "b9a6eef753c7",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Body Composition and Adipose Tissue in HIV",
-      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
+      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT03226821",
+      "url": "https://clinicaltrials.gov/study/NCT06554717",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "terminated"
+        "recruiting"
       ]
     },
     {
