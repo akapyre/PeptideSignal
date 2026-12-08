@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-07T18:47:16Z",
+  "generated_at": "2026-12-08T17:52:45Z",
   "items": [
+    {
+      "id": "5d717ef59e6b",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Efficacy and safety of retatrutide in adults with overweight, obesity, or type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
+      "summary": "Published in Naunyn Schmiedebergs Arch Pharmacol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Naunyn Schmiedebergs Arch Pharmacol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149865/",
+      "published": "2026-12-08",
+      "tags": [
+        "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "a41b8a518a39",
       "category": "research",
@@ -77,22 +93,6 @@
       "published": "2026-12-03",
       "tags": [
         "bpc-157",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "94fb969e6da3",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Retatrutide toxicity from online purchases prior to approval for human use: a case series.",
-      "summary": "Published in Clin Toxicol (Phila). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Clin Toxicol (Phila))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130599/",
-      "published": "2026-12-03",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -658,6 +658,22 @@
       ]
     },
     {
+      "id": "a5c14d438cfd",
+      "category": "clinical-trial",
+      "compound": "Thymosin Alpha-1",
+      "title": "TPF Concurrent Chemo-radiotherapy Plus Immunotherapy for Local Advanced Esophageal Squamous Cell Carcinoma",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-08.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06401447",
+      "published": "2026-01-12",
+      "tags": [
+        "thymosin alpha-1",
+        "clinicaltrials.gov",
+        "completed"
+      ]
+    },
+    {
       "id": "84888b8ca571",
       "category": "clinical-trial",
       "compound": "TB-500",
@@ -978,22 +994,6 @@
       ]
     },
     {
-      "id": "b9c0e7fc8109",
-      "category": "clinical-trial",
-      "compound": "Thymosin Alpha-1",
-      "title": "Thymalfasin Combined With Chemotherapy and Immunotherapy in TNBC Neoadjuvant Treatment",
-      "summary": "Status: NOT_YET_RECRUITING. Registry entry updated 2026-10-20.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07884201",
-      "published": "2026-01-10",
-      "tags": [
-        "thymosin alpha-1",
-        "clinicaltrials.gov",
-        "not_yet_recruiting"
-      ]
-    },
-    {
       "id": "e6c239eb3ca4",
       "category": "clinical-trial",
       "compound": "BPC-157",
@@ -1090,19 +1090,19 @@
       ]
     },
     {
-      "id": "b9a6eef753c7",
+      "id": "e5a4855a4f0b",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
+      "title": "Body Composition and Adipose Tissue in HIV",
+      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06554717",
+      "url": "https://clinicaltrials.gov/study/NCT03226821",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "recruiting"
+        "terminated"
       ]
     },
     {
