@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-09T03:26:47Z",
+  "generated_at": "2026-12-09T20:14:13Z",
   "items": [
+    {
+      "id": "30d005a4bf07",
+      "category": "research",
+      "compound": "SLU-PP-332",
+      "title": "Case Study: Detection of the Novel Pan-ERR Agonist SLU-PP-332 and Its Metabolites in a Patient's Urine Sample.",
+      "summary": "Published in Drug Test Anal. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Drug Test Anal)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158096/",
+      "published": "2026-12-09",
+      "tags": [
+        "slu-pp-332",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "5d717ef59e6b",
       "category": "research",
@@ -13,6 +29,22 @@
       "published": "2026-12-08",
       "tags": [
         "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "b4e2dbd68e0c",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells.",
+      "summary": "Published in Exp Eye Res. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Exp Eye Res)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154325/",
+      "published": "2026-12-08",
+      "tags": [
+        "mots-c",
         "research",
         "pubmed"
       ]
@@ -93,22 +125,6 @@
       "published": "2026-12-03",
       "tags": [
         "bpc-157",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "3a2383417c50",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "The effect of electroacupuncture on glucose metabolism and the hypothalamic PI3K-AKT signaling pathway in a DHEA-induced rat model of PCOS.",
-      "summary": "Published in Acupunct Med. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Acupunct Med)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43122475/",
-      "published": "2026-12-02",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -210,6 +226,22 @@
       ]
     },
     {
+      "id": "d6ffc7a5ce27",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The action potential firing properties of Kiss1 neurons in the medial amygdala of mice are sexually dimorphic and unique from hypothalamic anteroventral periventricular Kiss1 neurons.",
+      "summary": "Published in J Neuroendocrinol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (J Neuroendocrinol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154814/",
+      "published": "2026-12-01",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "a2bf7799633d",
       "category": "research",
       "compound": "Melanotan",
@@ -226,22 +258,6 @@
       ]
     },
     {
-      "id": "f65f2d9ad4db",
-      "category": "research",
-      "compound": "MOTS-c",
-      "title": "Lipocalin 2(+) mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation.",
-      "summary": "Published in Nat Cancer. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Nat Cancer)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113722/",
-      "published": "2026-11-30",
-      "tags": [
-        "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "0f39bf960b91",
       "category": "research",
       "compound": "LL-37",
@@ -251,22 +267,6 @@
       "source": "PubMed (Bioorg Chem)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118884/",
       "published": "2026-11-30",
-      "tags": [
-        "ll-37",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "d15fc0be4e7e",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "A Portable N-Terminal Biphenyl Motif in LL-37 Enhances the Activity of Short Human Cathelicidin Derivatives.",
-      "summary": "Published in J Med Chem. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Med Chem)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43095992/",
-      "published": "2026-11-26",
       "tags": [
         "ll-37",
         "research",
@@ -562,17 +562,17 @@
       ]
     },
     {
-      "id": "1f602cd9e5b4",
+      "id": "712fdccb4f10",
       "category": "research",
-      "compound": "SLU-PP-332",
-      "title": "Chemical optimization of the exercise mimetic SLU-PP-332 enables insight into estrogen-related receptor signaling.",
-      "summary": "Published in Int J Biol Macromol. See abstract for full findings.",
+      "compound": "LL-37",
+      "title": "The synthetic peptide GATR-3 shows significant antibacterial and biofilm-inhibition activity against shellfish- and oyster-associated bacteria Vibrio vulnificus and Vibrio parahaemolyticus.",
+      "summary": "Published in Comp Immunol Rep. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Int J Biol Macromol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41850449/",
-      "published": "2026-04-01",
+      "source": "PubMed (Comp Immunol Rep)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156362/",
+      "published": "2026-06-01",
       "tags": [
-        "slu-pp-332",
+        "ll-37",
         "research",
         "pubmed"
       ]
@@ -614,7 +614,7 @@
       "category": "clinical-trial",
       "compound": "retatrutide",
       "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-12-01.",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-12-09.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
       "url": "https://clinicaltrials.gov/study/NCT07165028",
@@ -623,6 +623,22 @@
         "retatrutide",
         "clinicaltrials.gov",
         "recruiting"
+      ]
+    },
+    {
+      "id": "4d569c0de013",
+      "category": "clinical-trial",
+      "compound": "retatrutide",
+      "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-09.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05931367",
+      "published": "2026-01-12",
+      "tags": [
+        "retatrutide",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -639,6 +655,22 @@
         "ghk-cu",
         "clinicaltrials.gov",
         "enrolling_by_invitation"
+      ]
+    },
+    {
+      "id": "884d75b27bdd",
+      "category": "clinical-trial",
+      "compound": "MOTS-c",
+      "title": "Long Term Outcomes After Vestibular Implantation",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-12-09.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06500975",
+      "published": "2026-01-12",
+      "tags": [
+        "mots-c",
+        "clinicaltrials.gov",
+        "recruiting"
       ]
     },
     {
@@ -698,22 +730,6 @@
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
       "url": "https://clinicaltrials.gov/study/NCT06383390",
-      "published": "2026-01-11",
-      "tags": [
-        "retatrutide",
-        "clinicaltrials.gov",
-        "active_not_recruiting"
-      ]
-    },
-    {
-      "id": "e1731bdb8c9f",
-      "category": "clinical-trial",
-      "compound": "retatrutide",
-      "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
-      "summary": "Status: ACTIVE_NOT_RECRUITING. Registry entry updated 2026-11-17.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06297603",
       "published": "2026-01-11",
       "tags": [
         "retatrutide",
@@ -1103,22 +1119,6 @@
         "tesamorelin",
         "clinicaltrials.gov",
         "terminated"
-      ]
-    },
-    {
-      "id": "17d1a0da7511",
-      "category": "clinical-trial",
-      "compound": "MOTS-c",
-      "title": "MOTS-c for Improving Insulin Sensitivity in Adults With Prediabetes and Overweight/Obesity",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-04-01.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07505745",
-      "published": "2026-01-04",
-      "tags": [
-        "mots-c",
-        "clinicaltrials.gov",
-        "recruiting"
       ]
     },
     {
