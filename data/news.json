@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:14:13Z",
+  "generated_at": "2026-12-10T22:09:32Z",
   "items": [
     {
       "id": "30d005a4bf07",
@@ -66,22 +66,6 @@
       ]
     },
     {
-      "id": "bdf3079c0881",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Navigating the Connection Between Obesity and Early Puberty: Insights From the Hypothalamic PI3K/AKT/mTOR Pathway.",
-      "summary": "Published in Obes Rev. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Obes Rev)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144976/",
-      "published": "2026-12-06",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "66d39715494f",
       "category": "research",
       "compound": "retatrutide",
@@ -101,7 +85,7 @@
       "id": "157411fc1fa6",
       "category": "research",
       "compound": "MOTS-c",
-      "title": "Ischemic Postconditioning Attenuates Myocardial Ischemia/Reperfusion Injury and Alters Ferroptosis- and Mitochondrial Quality Control-Associated Markers in Rats.",
+      "title": "Ischemic postconditioning attenuates myocardial ischemia/reperfusion injury and alters ferroptosis- and mitochondrial quality control-associated markers in rats.",
       "summary": "Published in Int J Biochem Cell Biol. See abstract for full findings.",
       "why_it_matters": "",
       "source": "PubMed (Int J Biochem Cell Biol)",
@@ -226,6 +210,22 @@
       ]
     },
     {
+      "id": "25a47e410c79",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Moxibustion Mitigates the ALK/JNK/NLRP3 Pyroptosis Signaling Pathway and Kisspeptin-Related Protein Expression in Cyclophosphamide-Induced Premature Ovarian Insufficiency Rats.",
+      "summary": "Published in Immun Inflamm Dis. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Immun Inflamm Dis)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164753/",
+      "published": "2026-12-01",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "d6ffc7a5ce27",
       "category": "research",
       "compound": "kisspeptin",
@@ -308,7 +308,7 @@
     {
       "id": "d4145caf233e",
       "category": "research",
-      "compound": "kisspeptin",
+      "compound": "Melanotan",
       "title": "Kisspeptin and melanocortin agonists in male sexual function: human evidence, endpoint interpretation, and translational gaps.",
       "summary": "Published in Neuropeptides. See abstract for full findings.",
       "why_it_matters": "",
@@ -316,7 +316,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142949/",
       "published": "2026-11-19",
       "tags": [
-        "kisspeptin",
+        "melanotan",
         "research",
         "pubmed"
       ]
@@ -429,6 +429,22 @@
       "published": "2026-11-01",
       "tags": [
         "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "9cfb3fb6d2c1",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The male effect and pheromones in bovines: neuroendocrine mechanisms and strategic applications for cattle and buffalo production.",
+      "summary": "Published in J Anim Sci Technol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (J Anim Sci Technol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163694/",
+      "published": "2026-11-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -610,22 +626,6 @@
       ]
     },
     {
-      "id": "d6e6c8a3bead",
-      "category": "clinical-trial",
-      "compound": "retatrutide",
-      "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-12-09.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07165028",
-      "published": "2026-01-12",
-      "tags": [
-        "retatrutide",
-        "clinicaltrials.gov",
-        "recruiting"
-      ]
-    },
-    {
       "id": "4d569c0de013",
       "category": "clinical-trial",
       "compound": "retatrutide",
@@ -639,6 +639,22 @@
         "retatrutide",
         "clinicaltrials.gov",
         "completed"
+      ]
+    },
+    {
+      "id": "d6e6c8a3bead",
+      "category": "clinical-trial",
+      "compound": "retatrutide",
+      "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-12-09.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07165028",
+      "published": "2026-01-12",
+      "tags": [
+        "retatrutide",
+        "clinicaltrials.gov",
+        "recruiting"
       ]
     },
     {
@@ -671,6 +687,22 @@
         "mots-c",
         "clinicaltrials.gov",
         "recruiting"
+      ]
+    },
+    {
+      "id": "cd29ca30c205",
+      "category": "clinical-trial",
+      "compound": "LL-37",
+      "title": "Periprosthetic Joint Infections: Diagnostic Accuracy and Cost-effectiveness Analysis of Serum and Synovial Markers",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-10.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04858217",
+      "published": "2026-01-12",
+      "tags": [
+        "ll-37",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -895,22 +927,6 @@
         "ll-37",
         "clinicaltrials.gov",
         "completed"
-      ]
-    },
-    {
-      "id": "6dde0031b56c",
-      "category": "clinical-trial",
-      "compound": "LL-37",
-      "title": "Evaluation of 25(OH)D3 and LL-37 Levels in Periimplant Sulcus Fluid",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-11-03.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07280754",
-      "published": "2026-01-11",
-      "tags": [
-        "ll-37",
-        "clinicaltrials.gov",
-        "recruiting"
       ]
     },
     {
