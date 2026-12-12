@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-11T23:01:21Z",
+  "generated_at": "2026-12-12T21:47:22Z",
   "items": [
+    {
+      "id": "4218c9b5e87e",
+      "category": "research",
+      "compound": "KPV",
+      "title": "Lysine-Proline-Valine attenuates oxidized low-density lipoprotein-induced foam cell formation and inflammatory responses in RAW264.7 macrophages.",
+      "summary": "Published in Tissue Cell. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Tissue Cell)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42854645/",
+      "published": "2027-02-01",
+      "tags": [
+        "kpv",
+        "research",
+        "pubmed"
+      ]
+    },
     {
       "id": "40d409b80a6f",
       "category": "research",
@@ -77,22 +93,6 @@
       "published": "2026-12-08",
       "tags": [
         "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "a41b8a518a39",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Impact of cathelicidin cleavage by SpeB on Streptococcus pyogenes CovRS signaling.",
-      "summary": "Published in J Bacteriol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Bacteriol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147126/",
-      "published": "2026-12-07",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
@@ -210,14 +210,14 @@
       ]
     },
     {
-      "id": "e9ed625f62ec",
+      "id": "3d1f07f598ae",
       "category": "research",
       "compound": "MOTS-c",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "summary": "Published in Alzheimers Dement. See abstract for full findings.",
+      "title": "Computational Prediction of a Putative UL144-MOTS-c Interface: A Comparative Structural Modeling Study with Human TNFRSF14.",
+      "summary": "Published in Molecules. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Alzheimers Dement)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137287/",
+      "source": "PubMed (Molecules)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176825/",
       "published": "2026-12-01",
       "tags": [
         "mots-c",
@@ -237,6 +237,22 @@
       "published": "2026-12-01",
       "tags": [
         "ss-31",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "6a4a986662ff",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Molecular and Biotechnological Advances in Sheep Reproduction: A Comprehensive Review.",
+      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Int J Mol Sci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176316/",
+      "published": "2026-12-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -285,6 +301,38 @@
       "published": "2026-12-01",
       "tags": [
         "melanotan",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "f381d14ff291",
+      "category": "research",
+      "compound": "Semax",
+      "title": "Neurotrophic Modulation of Cognition Through BDNF-TrkB and Adjacent Mechanisms: A Critical Narrative Review of Historical Foundations and Translational Evidence.",
+      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Int J Mol Sci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176127/",
+      "published": "2026-11-25",
+      "tags": [
+        "semax",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "96ab9c95a281",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Interaction of the Antimicrobial Peptide LL-37 with Individual Lipid Components and a Biomimetic Cutibacterium acnes Membrane Model: Insights from Langmuir Monolayer Studies.",
+      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Int J Mol Sci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176130/",
+      "published": "2026-11-25",
+      "tags": [
+        "ll-37",
         "research",
         "pubmed"
       ]
@@ -434,38 +482,6 @@
       ]
     },
     {
-      "id": "9cfb3fb6d2c1",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "The male effect and pheromones in bovines: neuroendocrine mechanisms and strategic applications for cattle and buffalo production.",
-      "summary": "Published in J Anim Sci Technol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Anim Sci Technol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163694/",
-      "published": "2026-11-01",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "4218c9b5e87e",
-      "category": "research",
-      "compound": "KPV",
-      "title": "Lysine-Proline-Valine attenuates oxidized low-density lipoprotein-induced foam cell formation and inflammatory responses in RAW264.7 macrophages.",
-      "summary": "Published in Tissue Cell. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Tissue Cell)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42854645/",
-      "published": "2026-10-07",
-      "tags": [
-        "kpv",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "dfd5a0426697",
       "category": "research",
       "compound": "tesamorelin",
@@ -548,7 +564,7 @@
     {
       "id": "b2eecde3e818",
       "category": "research",
-      "compound": "Semax",
+      "compound": "KPV",
       "title": "Synthetic Peptides in Pharmacy Compounding: Analysis of PCAC Recommendations and Industry Safety Standards.",
       "summary": "Published in Int J Pharm Compd. See abstract for full findings.",
       "why_it_matters": "",
@@ -556,7 +572,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42752426/",
       "published": "2026-07-01",
       "tags": [
-        "semax",
+        "kpv",
         "research",
         "pubmed"
       ]
