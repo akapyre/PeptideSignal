@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:47:22Z",
+  "generated_at": "2026-12-13T21:04:29Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -29,6 +29,38 @@
       "published": "2027-02-01",
       "tags": [
         "kpv",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "98e99a64cd05",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Vasomotor symptoms in menopause: from pathophysiology to the promise of new therapies.",
+      "summary": "Published in Gynecol Endocrinol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Gynecol Endocrinol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180921/",
+      "published": "2026-12-31",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "dd5a9017b496",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Biased Agonism and Receptor Trafficking in Incretin-Based Therapeutics: From Molecular Mechanisms to Clinical Translation.",
+      "summary": "Published in Diabetes Metab. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Diabetes Metab)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179998/",
+      "published": "2026-12-12",
+      "tags": [
+        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -93,22 +125,6 @@
       "published": "2026-12-08",
       "tags": [
         "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "66d39715494f",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
-      "summary": "Published in Eur J Clin Pharmacol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Eur J Clin Pharmacol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142442/",
-      "published": "2026-12-05",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -266,22 +282,6 @@
       "why_it_matters": "",
       "source": "PubMed (MethodsX)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43169310/",
-      "published": "2026-12-01",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "25a47e410c79",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Moxibustion Mitigates the ALK/JNK/NLRP3 Pyroptosis Signaling Pathway and Kisspeptin-Related Protein Expression in Cyclophosphamide-Induced Premature Ovarian Insufficiency Rats.",
-      "summary": "Published in Immun Inflamm Dis. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Immun Inflamm Dis)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43164753/",
       "published": "2026-12-01",
       "tags": [
         "kisspeptin",
