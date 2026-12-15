@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:04:29Z",
+  "generated_at": "2026-12-15T00:57:29Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -45,6 +45,54 @@
       "published": "2026-12-31",
       "tags": [
         "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "a91c0f32f62e",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Hypothalamic dysfunction in polycystic ovary syndrome: regulation of GnRH pulsatility and emerging therapies.",
+      "summary": "Published in Hum Reprod Update. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Hum Reprod Update)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184285/",
+      "published": "2026-12-14",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "5521ca9d7153",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The effects of kisspeptin (KP-10) on cumulus cell expansion and in vitro maturation of bovine oocytes.",
+      "summary": "Published in Zygote. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Zygote)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182216/",
+      "published": "2026-12-14",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "c211489cbe87",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Mechanistic insights into human cathelicidin LL-37-induced activation of a broadly conserved bacterial signaling system.",
+      "summary": "Published in J Bacteriol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (J Bacteriol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184306/",
+      "published": "2026-12-14",
+      "tags": [
+        "ll-37",
         "research",
         "pubmed"
       ]
@@ -258,38 +306,6 @@
       ]
     },
     {
-      "id": "6a4a986662ff",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Molecular and Biotechnological Advances in Sheep Reproduction: A Comprehensive Review.",
-      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Int J Mol Sci)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176316/",
-      "published": "2026-12-01",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "6b7b4edba558",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Kisspeptin/KISS1R signaling and neuroendocrine dysregulation in polyendocrine metabolic ovarian syndrome: A systematic review protocol.",
-      "summary": "Published in MethodsX. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (MethodsX)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43169310/",
-      "published": "2026-12-01",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "a2bf7799633d",
       "category": "research",
       "compound": "Melanotan",
@@ -498,6 +514,22 @@
       ]
     },
     {
+      "id": "d2691ba2e990",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Evaluation of a cathelicidin derivative fusion polypeptide for pathogen-targeted antimicrobial approach.",
+      "summary": "Published in Appl Microbiol Biotechnol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Appl Microbiol Biotechnol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181580/",
+      "published": "2026-09-24",
+      "tags": [
+        "ll-37",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "dea6b547ac58",
       "category": "research",
       "compound": "SS-31",
@@ -573,22 +605,6 @@
       "published": "2026-07-01",
       "tags": [
         "kpv",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "712fdccb4f10",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "The synthetic peptide GATR-3 shows significant antibacterial and biofilm-inhibition activity against shellfish- and oyster-associated bacteria Vibrio vulnificus and Vibrio parahaemolyticus.",
-      "summary": "Published in Comp Immunol Rep. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Comp Immunol Rep)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156362/",
-      "published": "2026-06-01",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
@@ -1122,19 +1138,19 @@
       ]
     },
     {
-      "id": "e5a4855a4f0b",
+      "id": "b9a6eef753c7",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Body Composition and Adipose Tissue in HIV",
-      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
+      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT03226821",
+      "url": "https://clinicaltrials.gov/study/NCT06554717",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "terminated"
+        "recruiting"
       ]
     },
     {
@@ -1277,22 +1293,6 @@
       "published": "2026-01-01",
       "tags": [
         "ara-290",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "35a8699c9d30",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Peripheral-blood transcriptomic and metabolomic profiling reveals inflammatory and lipid-associated alterations in rosacea.",
-      "summary": "Published in Front Immunol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Front Immunol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168578/",
-      "published": "2026-01-01",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
