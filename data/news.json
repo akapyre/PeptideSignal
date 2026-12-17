@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:51:39Z",
+  "generated_at": "2026-12-17T12:38:18Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -42,7 +42,7 @@
       "why_it_matters": "",
       "source": "PubMed (Expert Opin Biol Ther)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43191107/",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "tags": [
         "retatrutide",
         "research",
@@ -117,7 +117,7 @@
       "id": "dd5a9017b496",
       "category": "research",
       "compound": "retatrutide",
-      "title": "Biased Agonism and Receptor Trafficking in Incretin-Based Therapeutics: From Molecular Mechanisms to Clinical Translation.",
+      "title": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
       "summary": "Published in Diabetes Metab. See abstract for full findings.",
       "why_it_matters": "",
       "source": "PubMed (Diabetes Metab)",
