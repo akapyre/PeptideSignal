@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:38:18Z",
+  "generated_at": "2026-12-17T21:54:12Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -690,6 +690,22 @@
       ]
     },
     {
+      "id": "c52f2b41b1ec",
+      "category": "clinical-trial",
+      "compound": "MOTS-c",
+      "title": "Comparison of the Effects of General Anesthesia and Combined Spinal-Epidural Anesthesia on Ferroptosis, Humanin and MOTS-c Levels in Renal Transplantation",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-17.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07678073",
+      "published": "2026-01-12",
+      "tags": [
+        "mots-c",
+        "clinicaltrials.gov",
+        "completed"
+      ]
+    },
+    {
       "id": "884d75b27bdd",
       "category": "clinical-trial",
       "compound": "MOTS-c",
@@ -735,6 +751,22 @@
         "ll-37",
         "clinicaltrials.gov",
         "completed"
+      ]
+    },
+    {
+      "id": "7491f34c6c77",
+      "category": "clinical-trial",
+      "compound": "Thymosin Alpha-1",
+      "title": "A Study Evaluating Concurrent Chemoradiotherapy Combined With Dual Immune Checkpoint Blockade for Limited-stage Small Cell Lung Cancer",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-12-17.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07103408",
+      "published": "2026-01-12",
+      "tags": [
+        "thymosin alpha-1",
+        "clinicaltrials.gov",
+        "recruiting"
       ]
     },
     {
@@ -962,22 +994,6 @@
       ]
     },
     {
-      "id": "ec3dab912a6b",
-      "category": "clinical-trial",
-      "compound": "Thymosin Alpha-1",
-      "title": "Thymosin-\u03b11 for Recurrent Implantation Failure",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-11-10.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07675980",
-      "published": "2026-01-11",
-      "tags": [
-        "thymosin alpha-1",
-        "clinicaltrials.gov",
-        "recruiting"
-      ]
-    },
-    {
       "id": "6bf968e65530",
       "category": "regulatory",
       "compound": "Thymosin Alpha-1",
@@ -1106,22 +1122,6 @@
       ]
     },
     {
-      "id": "c52f2b41b1ec",
-      "category": "clinical-trial",
-      "compound": "MOTS-c",
-      "title": "Comparison of the Effects of General Anesthesia and Combined Spinal-Epidural Anesthesia on Ferroptosis, Humanin and MOTS-c Levels in Renal Transplantation",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-07-08.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07678073",
-      "published": "2026-01-07",
-      "tags": [
-        "mots-c",
-        "clinicaltrials.gov",
-        "recruiting"
-      ]
-    },
-    {
       "id": "86eb53c8d1fe",
       "category": "clinical-trial",
       "compound": "MOTS-c",
@@ -1138,19 +1138,19 @@
       ]
     },
     {
-      "id": "b9a6eef753c7",
+      "id": "e5a4855a4f0b",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
+      "title": "Body Composition and Adipose Tissue in HIV",
+      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06554717",
+      "url": "https://clinicaltrials.gov/study/NCT03226821",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "recruiting"
+        "terminated"
       ]
     },
     {
