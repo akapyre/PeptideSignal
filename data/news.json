@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:54:12Z",
+  "generated_at": "2026-12-18T12:13:47Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -29,6 +29,22 @@
       "published": "2027-02-01",
       "tags": [
         "kpv",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "fcd4b9aa2ae5",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Does Hepatic Glucagon Resistance Modify Retatrutide's Advantage? A Hypothesis Prompted by TRIUMPH-1.",
+      "summary": "Published in Diabetes Obes Metab. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Diabetes Obes Metab)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206162/",
+      "published": "2026-12-17",
+      "tags": [
+        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -109,22 +125,6 @@
       "published": "2026-12-14",
       "tags": [
         "ll-37",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "dd5a9017b496",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
-      "summary": "Published in Diabetes Metab. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Diabetes Metab)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43179998/",
-      "published": "2026-12-12",
-      "tags": [
-        "retatrutide",
         "research",
         "pubmed"
       ]
@@ -1202,14 +1202,14 @@
       ]
     },
     {
-      "id": "870b19fa66c3",
+      "id": "e288292cf229",
       "category": "research",
       "compound": "TB-500",
-      "title": "Regenerative peptides for inferior alveolar nerve injury: a narrative review.",
-      "summary": "Published in Front Dent Med. See abstract for full findings.",
+      "title": "Functional Characterization of N-acetyl-l-Leucyl-l-Lysine Supports a Peptide Prodrug Mechanism for TB-500.",
+      "summary": "Published in Biomater Res. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Front Dent Med)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43011877/",
+      "source": "PubMed (Biomater Res)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208256/",
       "published": "2026-01-01",
       "tags": [
         "tb-500",
@@ -1277,6 +1277,22 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "870b19fa66c3",
+      "category": "research",
+      "compound": "ARA-290",
+      "title": "Regenerative peptides for inferior alveolar nerve injury: a narrative review.",
+      "summary": "Published in Front Dent Med. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Dent Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43011877/",
+      "published": "2026-01-01",
+      "tags": [
+        "ara-290",
         "research",
         "pubmed"
       ]
