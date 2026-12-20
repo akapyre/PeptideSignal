@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:59:52Z",
+  "generated_at": "2026-12-20T11:48:45Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -66,6 +66,22 @@
       ]
     },
     {
+      "id": "417600b186d2",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Associations between urinary acrylamide metabolite concentrations and cardiometabolic markers in children in a European biomonitoring study.",
+      "summary": "Published in Environ Int. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Environ Int)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216274/",
+      "published": "2026-12-15",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "275a0ed468dc",
       "category": "research",
       "compound": "BPC-157",
@@ -106,22 +122,6 @@
       "why_it_matters": "",
       "source": "PubMed (Hum Reprod Update)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43184285/",
-      "published": "2026-12-14",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "5521ca9d7153",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "The effects of kisspeptin (KP-10) on cumulus cell expansion and in vitro maturation of bovine oocytes.",
-      "summary": "Published in Zygote. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Zygote)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182216/",
       "published": "2026-12-14",
       "tags": [
         "kisspeptin",
