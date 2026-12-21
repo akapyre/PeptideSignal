@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:15:49Z",
+  "generated_at": "2026-12-21T14:35:48Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -29,6 +29,22 @@
       "published": "2027-02-01",
       "tags": [
         "kpv",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "319ad38671b0",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model.",
+      "summary": "Published in Aging Brain. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Aging Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
+      "published": "2027-01-01",
+      "tags": [
+        "mots-c",
         "research",
         "pubmed"
       ]
@@ -114,22 +130,6 @@
       ]
     },
     {
-      "id": "a91c0f32f62e",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Hypothalamic dysfunction in polycystic ovary syndrome: regulation of GnRH pulsatility and emerging therapies.",
-      "summary": "Published in Hum Reprod Update. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Hum Reprod Update)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43184285/",
-      "published": "2026-12-14",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "c211489cbe87",
       "category": "research",
       "compound": "LL-37",
@@ -171,22 +171,6 @@
       "source": "PubMed (Exp Eye Res)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154325/",
       "published": "2026-12-08",
-      "tags": [
-        "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "157411fc1fa6",
-      "category": "research",
-      "compound": "MOTS-c",
-      "title": "Ischemic postconditioning attenuates myocardial ischemia/reperfusion injury and alters ferroptosis- and mitochondrial quality control-associated markers in rats.",
-      "summary": "Published in Int J Biochem Cell Biol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Int J Biochem Cell Biol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143219/",
-      "published": "2026-12-05",
       "tags": [
         "mots-c",
         "research",
@@ -301,6 +285,22 @@
       "published": "2026-12-01",
       "tags": [
         "ss-31",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "806effa3e3f2",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Hypocretin system as a bridge between wakefulness and reproduction in narcolepsy: Evidence from a narrative review.",
+      "summary": "Published in J Neuroendocrinol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (J Neuroendocrinol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218052/",
+      "published": "2026-12-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
