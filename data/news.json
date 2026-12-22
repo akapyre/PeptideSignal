@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:12:21Z",
+  "generated_at": "2026-12-22T13:41:56Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -610,22 +610,6 @@
       ]
     },
     {
-      "id": "92f07908188c",
-      "category": "clinical-trial",
-      "compound": "retatrutide",
-      "title": "A Study of Retatrutide (LY3437943) in Participants Without Type 2 Diabetes Who Have Obesity or Overweight",
-      "summary": "Status: ACTIVE_NOT_RECRUITING. Registry entry updated 2026-12-18.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT07357415",
-      "published": "2026-01-12",
-      "tags": [
-        "retatrutide",
-        "clinicaltrials.gov",
-        "active_not_recruiting"
-      ]
-    },
-    {
       "id": "e1731bdb8c9f",
       "category": "clinical-trial",
       "compound": "retatrutide",
@@ -642,19 +626,35 @@
       ]
     },
     {
-      "id": "4d569c0de013",
+      "id": "92f07908188c",
       "category": "clinical-trial",
       "compound": "retatrutide",
-      "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
-      "summary": "Status: COMPLETED. Registry entry updated 2026-12-09.",
+      "title": "A Study of Retatrutide (LY3437943) in Participants Without Type 2 Diabetes Who Have Obesity or Overweight",
+      "summary": "Status: ACTIVE_NOT_RECRUITING. Registry entry updated 2026-12-18.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT05931367",
+      "url": "https://clinicaltrials.gov/study/NCT07357415",
       "published": "2026-01-12",
       "tags": [
         "retatrutide",
         "clinicaltrials.gov",
-        "completed"
+        "active_not_recruiting"
+      ]
+    },
+    {
+      "id": "d6e6c8a3bead",
+      "category": "clinical-trial",
+      "compound": "retatrutide",
+      "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-12-09.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07165028",
+      "published": "2026-01-12",
+      "tags": [
+        "retatrutide",
+        "clinicaltrials.gov",
+        "recruiting"
       ]
     },
     {
