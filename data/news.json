@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:35:48Z",
+  "generated_at": "2026-12-22T00:12:21Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -45,6 +45,22 @@
       "published": "2027-01-01",
       "tags": [
         "mots-c",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "6e5ee2d09c1e",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "The molecular interplay between GnRH and kisspeptin neurons and prospects for therapeutic targeting.",
+      "summary": "Published in Expert Opin Ther Targets. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Expert Opin Ther Targets)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43221955/",
+      "published": "2026-12-21",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -482,22 +498,6 @@
       ]
     },
     {
-      "id": "8cc92b6d55c3",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Paternal kisspeptin-10 treatment ameliorates reproductive and metabolic alterations in the offspring of hypothyroid male rats.",
-      "summary": "Published in Mol Med. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Mol Med)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43188023/",
-      "published": "2026-09-25",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "d2691ba2e990",
       "category": "research",
       "compound": "LL-37",
@@ -610,22 +610,6 @@
       ]
     },
     {
-      "id": "e1731bdb8c9f",
-      "category": "clinical-trial",
-      "compound": "retatrutide",
-      "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
-      "summary": "Status: COMPLETED. Registry entry updated 2026-12-18.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06297603",
-      "published": "2026-01-12",
-      "tags": [
-        "retatrutide",
-        "clinicaltrials.gov",
-        "completed"
-      ]
-    },
-    {
       "id": "92f07908188c",
       "category": "clinical-trial",
       "compound": "retatrutide",
@@ -639,6 +623,22 @@
         "retatrutide",
         "clinicaltrials.gov",
         "active_not_recruiting"
+      ]
+    },
+    {
+      "id": "e1731bdb8c9f",
+      "category": "clinical-trial",
+      "compound": "retatrutide",
+      "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-18.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06297603",
+      "published": "2026-01-12",
+      "tags": [
+        "retatrutide",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -703,6 +703,22 @@
         "mots-c",
         "clinicaltrials.gov",
         "recruiting"
+      ]
+    },
+    {
+      "id": "e86f07bd0d19",
+      "category": "clinical-trial",
+      "compound": "SS-31",
+      "title": "Evaluation of the Regeneration Capacity of Satellite Cells From the Quadriceps Compared to That of the Diaphragm",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-21.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05194631",
+      "published": "2026-01-12",
+      "tags": [
+        "ss-31",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -1106,19 +1122,19 @@
       ]
     },
     {
-      "id": "e5a4855a4f0b",
+      "id": "b9a6eef753c7",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Body Composition and Adipose Tissue in HIV",
-      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
+      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
+      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT03226821",
+      "url": "https://clinicaltrials.gov/study/NCT06554717",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "terminated"
+        "recruiting"
       ]
     },
     {
@@ -1389,22 +1405,6 @@
       "published": "2025-01-10",
       "tags": [
         "selank",
-        "clinicaltrials.gov",
-        "completed"
-      ]
-    },
-    {
-      "id": "e86f07bd0d19",
-      "category": "clinical-trial",
-      "compound": "SS-31",
-      "title": "Evaluation of the Regeneration Capacity of Satellite Cells From the Quadriceps Compared to That of the Diaphragm",
-      "summary": "Status: COMPLETED. Registry entry updated 2024-12-06.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT05194631",
-      "published": "2024-01-12",
-      "tags": [
-        "ss-31",
         "clinicaltrials.gov",
         "completed"
       ]
