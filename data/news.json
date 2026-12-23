@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:50:48Z",
+  "generated_at": "2026-12-23T13:20:17Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -43,6 +43,22 @@
       "source": "PubMed (Aging Brain)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
       "published": "2027-01-01",
+      "tags": [
+        "mots-c",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "1c9cd31a54ad",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Targeting mitochondria-ER contact integrity with MOTS-c protects against cigarette smoke-driven skeletal muscle dysfunction.",
+      "summary": "Published in Metabolism. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Metabolism)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228097/",
+      "published": "2026-12-22",
       "tags": [
         "mots-c",
         "research",
@@ -130,22 +146,6 @@
       ]
     },
     {
-      "id": "48fb51a81b44",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
-      "summary": "Published in J Hepatol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Hepatol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186940/",
-      "published": "2026-12-14",
-      "tags": [
-        "retatrutide",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "c211489cbe87",
       "category": "research",
       "compound": "LL-37",
@@ -178,22 +178,6 @@
       ]
     },
     {
-      "id": "b4e2dbd68e0c",
-      "category": "research",
-      "compound": "MOTS-c",
-      "title": "Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells.",
-      "summary": "Published in Exp Eye Res. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Exp Eye Res)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154325/",
-      "published": "2026-12-08",
-      "tags": [
-        "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
       "id": "fcbc5b77588a",
       "category": "research",
       "compound": "BPC-157",
@@ -205,6 +189,22 @@
       "published": "2026-12-03",
       "tags": [
         "bpc-157",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "0f1eade051b7",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "Overcoming Formulation Challenges Across Molecular Classes: Rapid FAST Nanoformulation of BCS Class II/IV Drugs and Therapeutic Peptides.",
+      "summary": "Published in Fortune J Health Sci. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Fortune J Health Sci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230359/",
+      "published": "2026-12-01",
+      "tags": [
+        "retatrutide",
         "research",
         "pubmed"
       ]
