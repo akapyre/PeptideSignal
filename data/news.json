@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:20:17Z",
+  "generated_at": "2026-12-23T22:41:23Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -269,22 +269,6 @@
       "published": "2026-12-01",
       "tags": [
         "ipamorelin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "3d1f07f598ae",
-      "category": "research",
-      "compound": "MOTS-c",
-      "title": "Computational Prediction of a Putative UL144-MOTS-c Interface: A Comparative Structural Modeling Study with Human TNFRSF14.",
-      "summary": "Published in Molecules. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Molecules)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176825/",
-      "published": "2026-12-01",
-      "tags": [
-        "mots-c",
         "research",
         "pubmed"
       ]
@@ -1197,6 +1181,22 @@
       "published": "2026-01-01",
       "tags": [
         "tb-500",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "c08e9bde0f55",
+      "category": "research",
+      "compound": "MOTS-c",
+      "title": "Circulating MOTS-c Responses to a 12-week Concurrent Exercise Program in Breast Cancer Survivors.",
+      "summary": "Published in Integr Cancer Ther. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Integr Cancer Ther)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233272/",
+      "published": "2026-01-01",
+      "tags": [
+        "mots-c",
         "research",
         "pubmed"
       ]
