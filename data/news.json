@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:29:41Z",
+  "generated_at": "2026-12-24T22:36:31Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -34,15 +34,15 @@
       ]
     },
     {
-      "id": "319ad38671b0",
+      "id": "8c28a9ecd1d0",
       "category": "research",
       "compound": "MOTS-c",
-      "title": "Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model.",
-      "summary": "Published in Aging Brain. See abstract for full findings.",
+      "title": "Mitohormesis Alleviates Lung Ischemia-Reperfusion Injury via MOTS-c/Nrf2 Pathway.",
+      "summary": "Published in FASEB J. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Aging Brain)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
-      "published": "2027-01-01",
+      "source": "PubMed (FASEB J)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237524/",
+      "published": "2026-12-31",
       "tags": [
         "mots-c",
         "research",
@@ -322,14 +322,14 @@
       ]
     },
     {
-      "id": "96ab9c95a281",
+      "id": "d661e2ec0615",
       "category": "research",
       "compound": "LL-37",
-      "title": "Interaction of the Antimicrobial Peptide LL-37 with Individual Lipid Components and a Biomimetic Cutibacterium acnes Membrane Model: Insights from Langmuir Monolayer Studies.",
-      "summary": "Published in Int J Mol Sci. See abstract for full findings.",
+      "title": "Poly-D,L-Lactic Acid Filler Attenuates Ultraviolet-Induced Cutaneous Erythema and Associated Vascular Changes.",
+      "summary": "Published in J Funct Biomater. See abstract for full findings.",
       "why_it_matters": "",
-      "source": "PubMed (Int J Mol Sci)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176130/",
+      "source": "PubMed (J Funct Biomater)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238761/",
       "published": "2026-11-25",
       "tags": [
         "ll-37",
