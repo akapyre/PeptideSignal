@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:41:23Z",
+  "generated_at": "2026-12-24T13:29:41Z",
   "items": [
     {
       "id": "4218c9b5e87e",
@@ -50,6 +50,22 @@
       ]
     },
     {
+      "id": "c37249e3b0f2",
+      "category": "research",
+      "compound": "retatrutide",
+      "title": "A long-acting quintuple agonist for the GLP-1, GIP, glucagon, amylin, and calcitonin receptors induces greater weight loss than retatrutide in obese rats.",
+      "summary": "Published in Mol Metab. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Mol Metab)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234094/",
+      "published": "2026-12-23",
+      "tags": [
+        "retatrutide",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "1c9cd31a54ad",
       "category": "research",
       "compound": "MOTS-c",
@@ -93,38 +109,6 @@
       "published": "2026-12-17",
       "tags": [
         "retatrutide",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "100b9fb8ea6e",
-      "category": "research",
-      "compound": "retatrutide",
-      "title": "Biologic or not? The retatrutide debate through a clinician's lens.",
-      "summary": "Published in Expert Opin Biol Ther. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Expert Opin Biol Ther)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43191107/",
-      "published": "2026-12-16",
-      "tags": [
-        "retatrutide",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "417600b186d2",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Associations between urinary acrylamide metabolite concentrations and cardiometabolic markers in children in a European biomonitoring study.",
-      "summary": "Published in Environ Int. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Environ Int)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216274/",
-      "published": "2026-12-15",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -461,6 +445,22 @@
       "published": "2026-11-05",
       "tags": [
         "ss-31",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "386e5d27088e",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "GPR54 signaling activates YAP through the G\u03b1q/11-RhoA axis to promote tumorigenesis in triple-negative breast cancer.",
+      "summary": "Published in Cell Mol Biol Lett. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Cell Mol Biol Lett)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235055/",
+      "published": "2026-10-02",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
