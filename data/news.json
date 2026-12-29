@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:53:13Z",
+  "generated_at": "2026-12-29T01:35:56Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -285,22 +285,6 @@
       "published": "2026-12-01",
       "tags": [
         "ss-31",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "806effa3e3f2",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Hypocretin system as a bridge between wakefulness and reproduction in narcolepsy: Evidence from a narrative review.",
-      "summary": "Published in J Neuroendocrinol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Neuroendocrinol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218052/",
-      "published": "2026-12-01",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -1261,6 +1245,22 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "37e139effd96",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Beyond the hypothalamic-pituitary-gonadal axis: extraneuronal kisspeptin in the physiology and pathophysiology of early human pregnancy.",
+      "summary": "Published in Front Endocrinol (Lausanne). See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Endocrinol (Lausanne))",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249878/",
+      "published": "2026-01-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
