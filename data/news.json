@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:35:56Z",
+  "generated_at": "2026-12-29T14:44:00Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -594,22 +594,6 @@
       ]
     },
     {
-      "id": "e1731bdb8c9f",
-      "category": "clinical-trial",
-      "compound": "retatrutide",
-      "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
-      "summary": "Status: COMPLETED. Registry entry updated 2026-12-18.",
-      "why_it_matters": "",
-      "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06297603",
-      "published": "2026-01-12",
-      "tags": [
-        "retatrutide",
-        "clinicaltrials.gov",
-        "completed"
-      ]
-    },
-    {
       "id": "92f07908188c",
       "category": "clinical-trial",
       "compound": "retatrutide",
@@ -623,6 +607,22 @@
         "retatrutide",
         "clinicaltrials.gov",
         "active_not_recruiting"
+      ]
+    },
+    {
+      "id": "e1731bdb8c9f",
+      "category": "clinical-trial",
+      "compound": "retatrutide",
+      "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
+      "summary": "Status: COMPLETED. Registry entry updated 2026-12-18.",
+      "why_it_matters": "",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06297603",
+      "published": "2026-01-12",
+      "tags": [
+        "retatrutide",
+        "clinicaltrials.gov",
+        "completed"
       ]
     },
     {
@@ -1106,19 +1106,19 @@
       ]
     },
     {
-      "id": "b9a6eef753c7",
+      "id": "e5a4855a4f0b",
       "category": "clinical-trial",
       "compound": "tesamorelin",
-      "title": "Tesamorelin as an Adjunct to Exercise for Improving Physical Function in HIV",
-      "summary": "Status: RECRUITING. Registry entry updated 2026-05-19.",
+      "title": "Body Composition and Adipose Tissue in HIV",
+      "summary": "Status: TERMINATED. Registry entry updated 2026-05-19.",
       "why_it_matters": "",
       "source": "ClinicalTrials.gov",
-      "url": "https://clinicaltrials.gov/study/NCT06554717",
+      "url": "https://clinicaltrials.gov/study/NCT03226821",
       "published": "2026-01-05",
       "tags": [
         "tesamorelin",
         "clinicaltrials.gov",
-        "recruiting"
+        "terminated"
       ]
     },
     {
