@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:44:00Z",
+  "generated_at": "2026-12-29T23:14:49Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -66,6 +66,22 @@
       ]
     },
     {
+      "id": "b908312cc036",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "[Mechanism of electroacupuncture in improving diminished ovarian function in perimenopausal rats based on the kisspeptin/ follicle-stimulating hormone receptor pathway].",
+      "summary": "Published in Zhen Ci Yan Jiu. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Zhen Ci Yan Jiu)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251232/",
+      "published": "2026-12-25",
+      "tags": [
+        "kisspeptin",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
       "id": "c37249e3b0f2",
       "category": "research",
       "compound": "retatrutide",
@@ -93,22 +109,6 @@
       "published": "2026-12-22",
       "tags": [
         "mots-c",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "6e5ee2d09c1e",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "The molecular interplay between GnRH and kisspeptin neurons and prospects for therapeutic targeting.",
-      "summary": "Published in Expert Opin Ther Targets. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Expert Opin Ther Targets)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43221955/",
-      "published": "2026-12-21",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -445,22 +445,6 @@
       "published": "2026-11-05",
       "tags": [
         "ss-31",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "386e5d27088e",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "GPR54 signaling activates YAP through the G\u03b1q/11-RhoA axis to promote tumorigenesis in triple-negative breast cancer.",
-      "summary": "Published in Cell Mol Biol Lett. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Cell Mol Biol Lett)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235055/",
-      "published": "2026-10-02",
-      "tags": [
-        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -1245,6 +1229,22 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "f67de99a5b0d",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Immune mechanisms of fertility impairment in rheumatoid arthritis and related autoimmune diseases: from systemic inflammation to tissue-directed autoimmunity.",
+      "summary": "Published in Front Immunol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Immunol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251971/",
+      "published": "2026-01-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
