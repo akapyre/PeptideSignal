@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:14:49Z",
+  "generated_at": "2026-12-30T13:51:48Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -45,6 +45,22 @@
       "published": "2027-02-01",
       "tags": [
         "kpv",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "0d50e2605c3e",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Vitamin D-LL-37 Signaling in Melanoma: A Potential Link Between Epidermal Defense and Disease Progression.",
+      "summary": "Published in Anticancer Res. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Anticancer Res)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254507/",
+      "published": "2027-01-01",
+      "tags": [
+        "ll-37",
         "research",
         "pubmed"
       ]
@@ -141,22 +157,6 @@
       "published": "2026-12-14",
       "tags": [
         "bpc-157",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "c211489cbe87",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Mechanistic insights into human cathelicidin LL-37-induced activation of a broadly conserved bacterial signaling system.",
-      "summary": "Published in J Bacteriol. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Bacteriol)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43184306/",
-      "published": "2026-12-14",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
