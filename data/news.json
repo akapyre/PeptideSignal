@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:40:25Z",
+  "generated_at": "2026-12-31T14:03:41Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -77,6 +77,22 @@
       "published": "2026-12-31",
       "tags": [
         "mots-c",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "0cbcaaeac72d",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Effects of prenatal and early postnatal nutrition on the hypothalamic neuropeptide Y system in beef heifers.",
+      "summary": "Published in Anim Reprod Sci. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Anim Reprod Sci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258341/",
+      "published": "2026-12-26",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
@@ -1242,22 +1258,6 @@
       "why_it_matters": "",
       "source": "PubMed (Front Immunol)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43251971/",
-      "published": "2026-01-01",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "37e139effd96",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "Beyond the hypothalamic-pituitary-gonadal axis: extraneuronal kisspeptin in the physiology and pathophysiology of early human pregnancy.",
-      "summary": "Published in Front Endocrinol (Lausanne). See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Front Endocrinol (Lausanne))",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43249878/",
       "published": "2026-01-01",
       "tags": [
         "kisspeptin",
