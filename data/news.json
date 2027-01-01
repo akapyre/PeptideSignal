@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:42:32Z",
+  "generated_at": "2027-01-01T23:23:32Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -91,22 +91,6 @@
       "source": "PubMed (Anim Reprod Sci)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43258341/",
       "published": "2026-12-26",
-      "tags": [
-        "kisspeptin",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "b908312cc036",
-      "category": "research",
-      "compound": "kisspeptin",
-      "title": "[Mechanism of electroacupuncture in improving diminished ovarian function in perimenopausal rats based on the kisspeptin/ follicle-stimulating hormone receptor pathway].",
-      "summary": "Published in Zhen Ci Yan Jiu. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (Zhen Ci Yan Jiu)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43251232/",
-      "published": "2026-12-25",
       "tags": [
         "kisspeptin",
         "research",
@@ -1245,6 +1229,22 @@
       "published": "2026-01-01",
       "tags": [
         "selank",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "19e8f57baf93",
+      "category": "research",
+      "compound": "kisspeptin",
+      "title": "Exercise, low energy availability, and adiposity-related signals in pubertal endocrine regulation: mechanisms and clinical implications in children and adolescents.",
+      "summary": "Published in Front Endocrinol (Lausanne). See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Endocrinol (Lausanne))",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264718/",
+      "published": "2026-01-01",
+      "tags": [
+        "kisspeptin",
         "research",
         "pubmed"
       ]
