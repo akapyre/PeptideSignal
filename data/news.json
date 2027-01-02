@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:23:32Z",
+  "generated_at": "2027-01-02T13:15:28Z",
   "items": [
     {
       "id": "f329e51e2f85",
@@ -317,22 +317,6 @@
       "published": "2026-11-25",
       "tags": [
         "semax",
-        "research",
-        "pubmed"
-      ]
-    },
-    {
-      "id": "d661e2ec0615",
-      "category": "research",
-      "compound": "LL-37",
-      "title": "Poly-D,L-Lactic Acid Filler Attenuates Ultraviolet-Induced Cutaneous Erythema and Associated Vascular Changes.",
-      "summary": "Published in J Funct Biomater. See abstract for full findings.",
-      "why_it_matters": "",
-      "source": "PubMed (J Funct Biomater)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238761/",
-      "published": "2026-11-25",
-      "tags": [
-        "ll-37",
         "research",
         "pubmed"
       ]
@@ -1293,6 +1277,22 @@
       "published": "2026-01-01",
       "tags": [
         "ara-290",
+        "research",
+        "pubmed"
+      ]
+    },
+    {
+      "id": "1aa35fc5b194",
+      "category": "research",
+      "compound": "LL-37",
+      "title": "Distinct interactions of LL-37 and octenidine with lipoteichoic acid differentially modulate cytokine responses.",
+      "summary": "Published in Front Immunol. See abstract for full findings.",
+      "why_it_matters": "",
+      "source": "PubMed (Front Immunol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265936/",
+      "published": "2026-01-01",
+      "tags": [
+        "ll-37",
         "research",
         "pubmed"
       ]
